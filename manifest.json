@@ -1,0 +1,19 @@
+{
+  "name": "Dear Jogja",
+  "short_name": "Dear Jogja",
+  "description": "Panduan wisata, kuliner, outfit, dan itinerary Yogyakarta.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "id",
+  "background_color": "#FFF6F9",
+  "theme_color": "#EC5C93",
+  "categories": ["travel", "lifestyle", "food"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
